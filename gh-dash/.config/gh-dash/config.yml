@@ -1,10 +1,10 @@
 prSections:
   - title: Mine
-    filters: is:open author:@me
+    filters: is:open author:@me sort:created-desc
   - title: Review
-    filters: is:open review-requested:@me
+    filters: is:open review-requested:@me sort:created-desc
   - title: Involved
-    filters: is:open involves:@me
+    filters: is:open involves:@me sort:created-desc
 issuesSections:
   - title: Creator
     filters: is:open author:@me
