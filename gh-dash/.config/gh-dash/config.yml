@@ -33,7 +33,7 @@ defaults:
         width: 5
       repo:
         hidden: false
-        width: 40
+        width: 25
       author:
         width: 15
       authorIcon:
@@ -42,6 +42,9 @@ defaults:
         hidden: true
       base:
         hidden: true
+      labels:
+        hidden: false
+        width: 40
       lines:
         width: 15
     issues:
