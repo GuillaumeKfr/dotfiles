@@ -69,10 +69,10 @@ Analyze commits on the branch (`git log --oneline main..HEAD`, `git diff main..H
 
 <diagram, diff-sketch, or tree>
 
-## Evidence
+## Test Plan
 
-- **Before:** <screenshot/output/failing test run>
-  **After:** <screenshot/output/passing test run>
+- [x] <test or check already run, with result>
+- [ ] <test or check still to do>
 
 ## Merge Danger
 
@@ -88,14 +88,14 @@ Analyze commits on the branch (`git log --oneline main..HEAD`, `git diff main..H
 Skip preambles and keep prose brief. If a section does not apply, write `n/a` instead of dropping it.
 
 - **Summary:** the smallest visual that makes the key point. Pick one or a few of: pseudocode (logic), call tree (runtime flow), component tree (UI), file tree (layout/refactor), Mermaid (interaction/data flow), `diff` block (what changes when the surrounding shape exists), or the full block (when most of it is new).
-- **Evidence:** concrete proof the change works. Screenshots for visual changes; otherwise test results or console output, showing the exact test that now fails and passes (pseudocode is fine).
+- **Test Plan:** a todo list of checks. Mark `[x]` for those already run and passing (add the result or a screenshot for visual changes), `[ ]` for those not yet done.
 - **Merge Danger:** one-way door = destructive or hard to reverse; two-way door = cheap to roll back. Blast radius = scope of impact (consumer breakage, layout shift, mobile, etc.).
 
 Show the user the title and body for approval, then `gh pr create`.
 
 ### PR already exists
 
-The push already updated the code. Regenerate **Summary**, **Evidence**, and **Merge Danger** from all commits on the branch, preserving any other sections the user added. Show the updated description for approval, then apply with `gh pr edit --body`.
+The push already updated the code. Regenerate **Summary**, **Test Plan**, and **Merge Danger** from all commits on the branch, preserving any other sections the user added. Show the updated description for approval, then apply with `gh pr edit --body`.
 
 ## Step 6: Hand off to /autofix-pr
 
