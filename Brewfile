@@ -61,6 +61,7 @@ if OS.mac?
   cask "font-hack-nerd-font"
   cask "keepassxc"
   cask "neo4j-desktop"
+  cask "obsidian"
   cask "slack"
   cask "spotify"
   cask "tinycast"
